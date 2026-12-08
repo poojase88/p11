@@ -1,0 +1,206 @@
+Admin@DESKTOP-M3RBSE6 MINGW64 ~ (ssb)
+$ mkdir p11
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~ (ssb)
+$ cd p11
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (ssb)
+$ git init
+Initialized empty Git repository in C:/Users/Admin/p11/.git/
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "i wanna do my masters" >1.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 1.txt
+warning: in the working copy of '1.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   1.txt
+
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ gir commit -m "save1"
+bash: gir: command not found
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save1"
+[master (root-commit) 8a8ae68] save1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 1.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "In abroad" >>2.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 2.txt
+warning: in the working copy of '2.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   2.txt
+
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save2"
+[master e39c119] save2
+ 1 file changed, 1 insertion(+)
+ create mode 100644 2.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "the living expense is high" >>>2.txt
+bash: syntax error near unexpected token `>'
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "the living expense is high" >>2.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "the living expense is high" >>3.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 3.txt
+warning: in the working copy of '3.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save3"
+[master 50b3e05] save3
+ 1 file changed, 1 insertion(+)
+ create mode 100644 3.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "but there will be an experience of meeting like mind people" >>4.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 4.txt
+warning: in the working copy of '4.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save4"
+[master ae3844b] save4
+ 1 file changed, 1 insertion(+)
+ create mode 100644 4.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "and also can experience a good lifestyle" >>5.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 5.txt
+warning: in the working copy of '5.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save5"
+[master 886976d] save5
+ 1 file changed, 1 insertion(+)
+ create mode 100644 5.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ echo "hope for best" >>6.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git add 6.txt
+warning: in the working copy of '6.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git commit -m "save6"
+[master fe635fa] save6
+ 1 file changed, 1 insertion(+)
+ create mode 100644 6.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ dir
+1.txt  2.txt  3.txt  4.txt  5.txt  6.txt
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git log
+commit fe635fa8d24281b1b54a543625ebd6f9e600b6bc (HEAD -> master)
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:44:34 2026 +0530
+
+    save6
+
+commit 886976d8e6a0ffa6d784a6c9108d0472fb36be63
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:43:52 2026 +0530
+
+    save5
+
+commit ae3844bea872bc64aa64bdd726da3a413cd40c04
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:43:08 2026 +0530
+
+    save4
+
+commit 50b3e05b857c7806d686c632958eccce7b3d2ce2
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:42:19 2026 +0530
+
+    save3
+
+commit e39c119f26d0268e0694506eed93337c72e150e8
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:39:21 2026 +0530
+
+    save2
+
+commit 8a8ae6873468d553b0e3e0e9dbb5143aac9b1fcc
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:38:25 2026 +0530
+
+    save1
+
+Admin@DESKTOP-M3RBSE6 MINGW64 ~/p11 (master)
+$ git show -3 head
+commit fe635fa8d24281b1b54a543625ebd6f9e600b6bc (HEAD -> master)
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:44:34 2026 +0530
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:44:34 2026 +0530
+
+    save6
+
+diff --git a/6.txt b/6.txt
+new file mode 100644
+index 0000000..dd36769
+--- /dev/null
++++ b/6.txt
+@@ -0,0 +1 @@
++hope for best
+
+commit 886976d8e6a0ffa6d784a6c9108d0472fb36be63
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:43:52 2026 +0530
+
+    save5
+
+diff --git a/5.txt b/5.txt
+new file mode 100644
+index 0000000..1300357
+--- /dev/null
++++ b/5.txt
+@@ -0,0 +1 @@
++and also can experience a good lifestyle
+
+commit ae3844bea872bc64aa64bdd726da3a413cd40c04
+Author: poojase88 <poojase88@gmail.com>
+Date:   Tue Dec 8 14:43:08 2026 +0530
+
+    save4
+
+diff --git a/4.txt b/4.txt
+new file mode 100644
+index 0000000..deaaf6d
+--- /dev/null
++++ b/4.txt
+@@ -0,0 +1 @@
++but there will be an experience of meeting like mind people
+(END)
